@@ -1,0 +1,88 @@
+$bg-color: linear-gradient(180deg, #F6F2EB 0%, #F1ECE3 63.21%, #F1ECE3 87.87%);
+nav{
+    background: $bg-color;
+}
+.nav-link{
+    font-size: .9rem;
+}
+.nav-link:hover{
+    text-decoration: underline;
+}
+.logo{
+	transform: translateY(10px);
+    background: $bg-color;
+    height: 50px;
+}
+.badge{
+    left: 90%;
+}
+main{
+    background: $bg-color;
+    z-index: 0;
+}
+.background{
+    background: linear-gradient(233.7deg, #DAE1E6 -6.64%, #F3E9E3 114.04%);
+    width: 590px;
+    height: 925px;
+;
+}
+.prayer-img{
+    transform: scaleX(-1);
+}
+.christ-img{
+    position: relative;
+    width: 110%;
+    height: auto;
+    z-index: 2;
+}
+.middle-section{
+    display: grid;
+    justify-content: center;
+}
+.christ-background{
+    background: linear-gradient(233.7deg, #DAE1E6 -6.64%, #F3E9E3 114.04%);
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+    width:60%;
+    height:90%;
+    
+}
+.div-container{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+.left-section, .middle-section, .right-section{
+    display: flex;
+    flex-direction: column;
+    // justify-content: space-evenly;
+    align-items: center;
+}
+
+.middle-section{
+    position: relative;
+    top: 0rem;
+}
+
+.nun-img{
+    width: 5rem;
+    height: 10rem;
+    bottom: 0;
+    top: 2rem;
+}
+.lt-bg{
+    width: 5rem;
+    height: 9rem;
+    bottom: 0;
+    background: rgb(225, 162, 120);
+    transform: rotate(20deg);
+    transform-origin: 100% 65%;
+    bottom: 1rem;
+}
+.lt-img{
+    position: relative;
+    top: 10rem;
+    border: .5px solid black;
+    border-radius: 50% 50% 0 0;
+    margin-top: 2rem;
+}
