@@ -31,10 +31,6 @@ main {
   height: 925px;
 }
 
-.prayer-img {
-  transform: scaleX(-1);
-}
-
 .christ-img {
   position: relative;
   width: 110%;
@@ -86,6 +82,13 @@ main {
   top: 0rem;
 }
 
+.donate-badge {
+  position: absolute;
+  left: 37rem;
+  top: -3rem;
+  width: 7rem;
+}
+
 .nun-img {
   width: 6rem;
   height: 12rem;
@@ -135,13 +138,119 @@ main {
   width: 8rem;
   height: 9rem;
   margin: 6.5rem;
-  top: 3rem;
-  margin-top: -10rem;
-  margin-bottom: 5rem;
+  top: 2rem;
+  margin-top: -13rem;
+  margin-bottom: 3rem;
 }
 
 .star {
   position: absolute;
   top: 15rem;
   left: 3.5rem;
+}
+
+.rt-img {
+  right: 6rem;
+  position: relative;
+  top: 11.35rem;
+  border: 0.2px solid black;
+  border-radius: 50% 50% 0 0;
+  margin-top: 2rem;
+  height: 20rem;
+  width: 22rem;
+}
+
+.prayer-img {
+  position: absolute;
+  height: 20rem;
+  width: 22rem;
+}
+
+.curved-word svg {
+  transform: rotate(-33deg);
+  position: absolute;
+  top: -3rem;
+  left: -8rem;
+}
+.curved-word svg text {
+  fill: black;
+  font: monospace;
+  letter-spacing: 0.7rem;
+  font-size: 16px;
+  offset: 50%;
+}
+
+.play-btn {
+  position: absolute;
+  right: 5rem;
+  bottom: 1.5rem;
+  width: 2.5rem;
+}
+
+.rd-message {
+  right: 6rem;
+  position: relative;
+  top: 11.35rem;
+  margin-top: 2rem;
+  height: 20rem;
+  width: 22rem;
+}
+
+.heading {
+  position: absolute;
+  font-size: 3rem;
+  top: 4rem;
+  padding-left: 1rem;
+}
+
+.sub-heading {
+  position: absolute;
+  top: 11rem;
+  padding-left: 1rem;
+  font-size: 1rem;
+  font-weight: 100;
+  margin-top: 1rem;
+}
+
+.round-effect {
+  height: 4rem;
+  width: 4rem;
+  background: linear-gradient(231.23deg, #DFE3E6 10.6%, #F0E8E4 92.97%);
+  position: absolute;
+  right: 5rem;
+  top: 4rem;
+  border-radius: 50%;
+}
+
+.hero-box {
+  align-items: center;
+  justify-content: center;
+  background: rgb(252, 252, 252);
+  width: 90vw;
+  height: 15vw;
+  left: 5vw;
+  position: absolute;
+  top: 57rem;
+  z-index: 5;
+  text-align: center;
+}
+
+.faith {
+  padding-top: 5rem;
+}
+
+.rating {
+  font-size: 2rem;
+  position: relative;
+  z-index: 5;
+  left: 6rem;
+}
+
+.fly {
+  padding-top: 4.5rem;
+  width: 8rem;
+  margin: -1rem;
+  z-index: 3;
+  position: relative;
+  left: 3rem;
 }/*# sourceMappingURL=main.css.map */
